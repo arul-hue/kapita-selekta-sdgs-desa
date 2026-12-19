@@ -1,24 +1,12 @@
-# Pengumpulan Proyek SDGs Desa
-
-**Kapita Selekta · Institut Teknologi Sumatera**
-
-Ketua kelompok mengirimkan satu tautan folder GitHub publik yang memuat berkas kelompok. Setiap mahasiswa mengirimkan tautan video logbook secara terpisah.
-
-| Agenda           | Batas waktu       | Tempat pengumpulan                            |
-| ---------------- | ----------------- | --------------------------------------------- |
-| Berkas kelompok  | [tanggal dan jam] | [kanal pengumpulan]                           |
-| Logbook individu | [tanggal dan jam] | [formulir atau lembar tautan]                 |
-| Susulan LoA      | [tanggal dan jam] | Folder artikel pada tautan kelompok yang sama |
-
 ## Identitas kelompok
 
-| Keterangan         | Isian                         |
-| ------------------ | ----------------------------- |
-| Kelompok dan kelas | 01 · RB    |
-| Desa mitra         | Desa Purwodadi simpang, kecamatan Tanjung Bintang, kabupaten Lampung Selatan  |
-| Judul proyek       | Implementasi sistem pelayanan persuratan desa berbasis mobile dalam mendukung efesiensi proses administrasi di desa purwodadi simpang                       |
-| Produk             | Aplikasi SuDes, berbasis adroid untuk pengajuan surat secara digital, penyampaian informasi persyaratan, dan pemantauan status pengajuan surat      |
-| Ketua dan anggota  | Syahrul afwan · Muhammad Alfarabi, Jundi Lamtara, Roy Kurniawan, Sahal Alvin Zairy |
+| Keterangan         | Isian                                                                                                                                          |
+| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------- |
+| Kelompok dan kelas | 01 · RB                                                                                                                                        |
+| Desa mitra         | Desa Purwodadi simpang, kecamatan Tanjung Bintang, kabupaten Lampung Selatan                                                                   |
+| Judul proyek       | Implementasi sistem pelayanan persuratan desa berbasis mobile dalam mendukung efesiensi proses administrasi di desa purwodadi simpang          |
+| Produk             | Aplikasi SuDes, berbasis adroid untuk pengajuan surat secara digital, penyampaian informasi persyaratan, dan pemantauan status pengajuan surat |
+| Ketua dan anggota  | Syahrul afwan · Muhammad Alfarabi, Jundi Lamtara, Roy Kurniawan, Sahal Alvin Zairy                                                             |
 
 ## Daftar berkas kelompok
 

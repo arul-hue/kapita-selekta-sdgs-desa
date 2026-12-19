@@ -18,6 +18,6 @@ Saya memberikan pilihan ini secara sukarela. Saya dapat menghubungi Syahrul Afwa
 
 [Tempat dan tanggal sesuai surat izin publikasi]
 
-| Pemberi persetujuan                                 | Perwakilan kelompok       |
-| --------------------------------------------------- | ------------------------- |
-| [tanda tangan dan nama sesuai surat izin publikasi] | Syahrul Afwan — 124140096 |
+| Pemberi persetujuan                                                 | Perwakilan kelompok       |
+| ------------------------------------------------------------------- | ------------------------- |
+| [Lihat dokumen izin (PDF)](K01_PurwodadiSimpang_Izin_Publikasi.pdf) | Syahrul Afwan — 124140096 |
