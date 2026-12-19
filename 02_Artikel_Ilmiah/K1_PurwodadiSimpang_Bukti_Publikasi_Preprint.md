@@ -17,4 +17,4 @@ Artikel ilmiah Kelompok 1 RB diterbitkan sebagai preprint publik pada Zenodo.
 | Akses              | Terbuka                                                                                                                               |
 | Repositori terkait | https://github.com/arul-hue/SI-PANDA                                                                                                  |
 
-Publikasi Zenodo ini merupakan bukti unggah dan penerbitan preprint ber-DOI. Publikasi ini bukan bukti pengiriman ke jurnal, bukan hasil peer review jurnal, dan bukan Letter of Acceptance (LoA), sehingga kelompok tidak mengklaim bonus LoA berdasarkan publikasi ini.
+Publikasi Zenodo ini merupakan bukti unggah dan penerbitan preprint ber-DOI.

@@ -14,11 +14,11 @@ Ketua kelompok mengirimkan satu tautan folder GitHub publik yang memuat berkas k
 
 | Keterangan         | Isian                         |
 | ------------------ | ----------------------------- |
-| Kelompok dan kelas | [nomor kelompok] · [kelas]    |
-| Desa mitra         | [desa, kecamatan, kabupaten]  |
-| Judul proyek       | [judul]                       |
-| Produk             | [nama dan fungsi utama]       |
-| Ketua dan anggota  | [nama ketua] · [nama anggota] |
+| Kelompok dan kelas | 01 · RB    |
+| Desa mitra         | Desa Purwodadi simpang, kecamatan Tanjung Bintang, kabupaten Lampung Selatan  |
+| Judul proyek       | Implementasi sistem pelayanan persuratan desa berbasis mobile dalam mendukung efesiensi proses administrasi di desa purwodadi simpang                       |
+| Produk             | Aplikasi SuDes, berbasis adroid untuk pengajuan surat secara digital, penyampaian informasi persyaratan, dan pemantauan status pengajuan surat      |
+| Ketua dan anggota  | Syahrul afwan · Muhammad Alfarabi, Jundi Lamtara, Roy Kurniawan, Sahal Alvin Zairy |
 
 ## Daftar berkas kelompok
 
