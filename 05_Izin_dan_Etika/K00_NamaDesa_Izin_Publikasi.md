@@ -1,25 +1,23 @@
 # Persetujuan penggunaan dan publikasi data atau dokumentasi
 
-**Proyek [judul] · Kelompok [nomor] · Desa [nama]**
+**Proyek SuDes · Kelompok 01 · Desa Purwodadi Simpang**
 
-Saya, [nama], telah menerima penjelasan dari [nama perwakilan kelompok] mengenai tujuan [tujuan], materi yang akan digunakan [uraian spesifik], serta jangka waktu penggunaan [periode]. Saya memahami bahwa materi yang diterbitkan secara publik dapat dilihat dan disalin oleh orang lain.
+Saya, Pak Asep Kristiyanto, telah menerima penjelasan dari Syahrul Afwan selaku ketua Kelompok 1 RB mengenai tujuan penggunaan dan publikasi dokumentasi proyek SI PANDA, materi yang akan digunakan, serta jangka waktu penggunaan selama kegiatan dan pengumpulan Final Project Kapita Selekta Informatika. Saya memahami bahwa materi yang diterbitkan secara publik dapat dilihat dan disalin oleh orang lain.
 
-Saya menandai pilihan saya untuk setiap jenis materi. Kolom yang tidak disetujui tidak boleh digunakan. Tuliskan kanal yang disetujui secara spesifik.
+Saya menandai pilihan saya untuk setiap jenis materi. Kolom yang tidak disetujui tidak boleh digunakan.
 
-| Materi | Penggunaan dalam kegiatan atau laporan internal (ya/tidak) | Publikasi (ya/tidak) | Kanal yang disetujui dan batasan |
-| --- | --- | --- | --- |
-| Data [jenis] | [isi] | [isi] | [isi] |
-| Foto [uraian] | [isi] | [isi] | [isi] |
-| Rekaman video atau suara [uraian] | [isi] | [isi] | [isi] |
+| Materi                                                                 | Penggunaan dalam kegiatan atau laporan internal (ya/tidak) | Publikasi (ya/tidak) | Kanal yang disetujui dan batasan                                                                                                                |
+| ---------------------------------------------------------------------- | ---------------------------------------------------------- | -------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------- |
+| Data hasil evaluasi proyek dalam bentuk rekap/agregat                  | Ya                                                         | Ya                   | Laporan akhir, artikel media massa, artikel ilmiah, presentasi akhir, dan folder GitHub kelompok. Data mentah responden tidak dipublikasikan.   |
+| Foto dokumentasi kegiatan proyek di Desa Purwodadi Simpang             | Ya                                                         | Ya                   | Laporan akhir, presentasi akhir, artikel, video logbook, video demonstrasi, dan folder GitHub kelompok, sesuai batas izin pada surat publikasi. |
+| Rekaman video atau suara dokumentasi kegiatan dan demonstrasi SI PANDA | Ya                                                         | Ya                   | YouTube, laporan akhir, presentasi akhir, dan folder GitHub kelompok, sesuai batas izin pada surat publikasi.                                   |
 
-Kanal yang dapat dipilih meliputi GitHub publik, YouTube, media massa dan artikel ilmiah.
+Ketentuan penyamaran nama, wajah atau suara — data pribadi warga yang tidak diperlukan untuk dokumentasi proyek tidak ditampilkan. Data mentah kuesioner disimpan dengan akses terbatas dan tidak dimasukkan ke repositori publik.
 
-Ketentuan penyamaran nama, wajah atau suara — [isi].
+Saya memberikan pilihan ini secara sukarela. Saya dapat menghubungi Syahrul Afwan selaku ketua kelompok untuk bertanya atau meminta perubahan penggunaan materi.
 
-Saya memberikan pilihan ini secara sukarela. Saya dapat menghubungi [kanal resmi] untuk bertanya atau meminta perubahan penggunaan materi.
+[Tempat dan tanggal sesuai surat izin publikasi]
 
-[Tempat, tanggal]
-
-| Pemberi persetujuan | Perwakilan kelompok |
-| --- | --- |
-| [tanda tangan dan nama] | [tanda tangan dan nama] |
+| Pemberi persetujuan                  | Perwakilan kelompok       |
+| ------------------------------------ | ------------------------- |
+| Bisa dilihat di surat izin publikasi | Syahrul Afwan — 124140096 |
